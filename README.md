@@ -1,0 +1,2 @@
+# Analisador-PBIX
+Analisador PBIX
